@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /de/
+Disallow: /en/
+Disallow: /author/
+Allow: /
+
+Sitemap: https://bpn-group.com/sitemap_index.xml
